@@ -14,7 +14,8 @@ import {
   HardDrive,
   TrendingUp,
   Clock,
-  Building
+  Building,
+  Wallet
 } from 'lucide-react';
 import { DigitalProduct, Language } from '../types';
 
@@ -148,12 +149,19 @@ export const ProductCard: React.FC<ProductCardProps> = ({
           <div className="flex items-center gap-1.5 pointer-events-auto">
             {product.isFree ? (
               <span className="px-2.5 py-1 rounded-lg text-xs font-black bg-emerald-500 text-slate-950 shadow-md">
-                {isKu ? 'بێ بەرامبەر (خۆڕایی)' : 'FREE'}
+                {isKu ? 'بێ بەرامبەر (خۆڕایی)' : isAr ? 'مجاني' : 'FREE'}
               </span>
             ) : (
-              <span className="px-2.5 py-1 rounded-lg text-xs font-black bg-indigo-600 text-white shadow-md">
-                ${product.price?.toFixed(2)}
-              </span>
+              <div className="flex flex-col items-end gap-0.5">
+                <span className="px-2.5 py-1 rounded-lg text-xs font-black bg-indigo-600 text-white shadow-md font-mono" dir="ltr">
+                  ${product.price?.toFixed(2)}
+                </span>
+                {product.localPayment?.priceIQD && (
+                  <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-950/90 text-emerald-300 border border-emerald-500/40 font-mono" dir="ltr">
+                    {product.localPayment.priceIQD.toLocaleString('en-US')} IQD
+                  </span>
+                )}
+              </div>
             )}
           </div>
         </div>
@@ -307,21 +315,35 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 hover:from-emerald-500 hover:to-cyan-500 text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-all shadow-md shadow-emerald-950 hover:scale-[1.02]"
-              title={isKu ? 'سەردانیکردن و کردنەوەی پلاتفۆرمەکە' : 'Open / Visit Live Platform'}
+              title={isKu ? 'سەردانیکردن و کردنەوەی پلاتفۆرمەکە' : isAr ? 'زيارة وفتح المنصة' : 'Open / Visit Live Platform'}
             >
               <ExternalLink className="w-3.5 h-3.5" />
-              <span>{isKu ? 'کردنەوە و سەردانیکردن' : 'Open Platform'}</span>
+              <span>{isKu ? 'کردنەوە و سەردانیکردن' : isAr ? 'فتح المنصة' : 'Open Platform'}</span>
             </a>
+          ) : product.localPayment || !product.purchaseUrl ? (
+            <button
+              type="button"
+              onClick={() => onViewDetails(product)}
+              className="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-600 hover:from-emerald-500 hover:to-indigo-500 text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-all shadow-md shadow-emerald-950/60 hover:scale-[1.02] cursor-pointer"
+              title={isKu ? 'کڕین بە FIB / FastPay / کی کارد و تاقیکردنەوە' : isAr ? 'الشراء عبر FIB / FastPay / كي كارد' : 'Preview & Pay via FIB / FastPay / QiCard'}
+            >
+              <Wallet className="w-3.5 h-3.5" />
+              <span>
+                {product.interactiveTool === 'partition-calculator'
+                  ? (isKu ? 'حاسیبە و کڕین' : isAr ? 'الحاسبة والشراء' : 'Calculator & Buy')
+                  : (isKu ? 'کڕین (FIB / FastPay)' : isAr ? 'شراء (FIB / FastPay)' : 'Buy (FIB / FastPay)')}
+              </span>
+            </button>
           ) : (
             <a
-              href={product.purchaseUrl || `https://Sas-dijitalProducts.com/buy/${product.id}`}
+              href={product.purchaseUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-all shadow-md shadow-indigo-600/30 hover:scale-[1.02]"
-              title={isKu ? 'کڕینی دەستبەجێ بەستەر' : 'Instant Buy Now'}
+              title={isKu ? 'کڕینی دەستبەجێ بەستەر' : isAr ? 'شراء فوري' : 'Instant Buy Now'}
             >
               <ExternalLink className="w-3.5 h-3.5" />
-              <span>{isKu ? 'کڕینی ئێستا (Buy Now)' : 'Buy Now'}</span>
+              <span>{isKu ? 'کڕینی ئێستا (Buy Now)' : isAr ? 'شراء الآن' : 'Buy Now'}</span>
             </a>
           )}
 

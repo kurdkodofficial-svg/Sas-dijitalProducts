@@ -17,11 +17,14 @@ import {
   TrendingUp,
   Clock,
   Building,
-  CheckCircle2
+  CheckCircle2,
+  Wallet
 } from 'lucide-react';
 import { DigitalProduct, Language } from '../types';
 import { ProjectTimeline } from './ProjectTimeline';
 import { PriceTrendChart } from './PriceTrendChart';
+import { PartitionCalculator } from './PartitionCalculator';
+import { IraqPaymentBox } from './IraqPaymentBox';
 
 interface ProductModalProps {
   product: DigitalProduct | null;
@@ -128,8 +131,15 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 alt={title}
                 className="w-full h-auto aspect-square sm:aspect-[4/3] object-cover object-center group-hover:scale-102 transition-transform duration-500"
               />
-              <div className="absolute top-3 left-3 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-xl border border-slate-800 text-xs font-black text-indigo-400">
-                {product.isFree ? (isKu ? 'خۆڕایی' : isAr ? 'مجاناً' : 'FREE') : `$${product.price?.toFixed(2)}`}
+              <div className="absolute top-3 left-3 bg-slate-950/90 backdrop-blur-md px-3 py-1.5 rounded-xl border border-slate-800 text-xs font-black text-indigo-400 flex flex-col items-start">
+                <span dir="ltr">
+                  {product.isFree ? (isKu ? 'خۆڕایی' : isAr ? 'مجاناً' : 'FREE') : `$${product.price?.toFixed(2)}`}
+                </span>
+                {!product.isFree && product.localPayment?.priceIQD && (
+                  <span className="text-[10px] font-mono text-emerald-300" dir="ltr">
+                    {product.localPayment.priceIQD.toLocaleString('en-US')} IQD
+                  </span>
+                )}
               </div>
             </div>
 
@@ -195,9 +205,38 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                       rel="noopener noreferrer"
                       className="w-full py-3 px-4 rounded-xl font-bold text-sm bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-lg shadow-emerald-900/30 flex items-center justify-center gap-2 transition-all hover:scale-[1.01]"
                     >
-                      <Download className="w-4 h-4" />
-                      <span>{isKu ? 'داگرتنی ڕاستەوخۆ (Google Drive / Telegram / File)' : isAr ? 'تحميل مباشر (Google Drive / Telegram / ملف)' : 'Direct Download / Drive Access'}</span>
+                      {product.downloadUrl.includes('github.com') ? (
+                        <>
+                          <ExternalLink className="w-4 h-4" />
+                          <span>{isKu ? 'ڕیپۆزیتۆری و کۆد لە GitHub' : isAr ? 'المستودع على GitHub' : 'View Repository on GitHub'}</span>
+                        </>
+                      ) : (
+                        <>
+                          <Download className="w-4 h-4" />
+                          <span>{isKu ? 'داگرتنی ڕاستەوخۆ (Google Drive / Telegram / File)' : isAr ? 'تحميل مباشر (Google Drive / Telegram / ملف)' : 'Direct Download / Drive Access'}</span>
+                        </>
+                      )}
                     </a>
+                  )}
+
+                  {!product.isFree && product.localPayment && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const el = document.getElementById('iraq-payment-section');
+                        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                      }}
+                      className="w-full py-3 px-4 rounded-xl font-bold text-sm bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 hover:from-emerald-500 hover:to-cyan-500 text-white shadow-lg shadow-emerald-950 flex items-center justify-center gap-2 transition-all hover:scale-[1.01] cursor-pointer"
+                    >
+                      <Wallet className="w-4 h-4" />
+                      <span>
+                        {isKu
+                          ? `کڕین بە FIB / FastPay / کی کارد (${product.localPayment.priceIQD.toLocaleString('en-US')} IQD)`
+                          : isAr
+                          ? `الشراء عبر FIB / FastPay / كي كارد (${product.localPayment.priceIQD.toLocaleString('en-US')} IQD)`
+                          : `Pay via FIB / FastPay / QiCard (${product.localPayment.priceIQD.toLocaleString('en-US')} IQD)`}
+                      </span>
+                    </button>
                   )}
 
                   {!product.isFree && product.purchaseUrl && (
@@ -208,7 +247,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                       className="w-full py-3 px-4 rounded-xl font-bold text-sm bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-900/30 flex items-center justify-center gap-2 transition-all hover:scale-[1.01]"
                     >
                       <ExternalLink className="w-4 h-4" />
-                      <span>{isKu ? 'کڕین لە ماڵپەڕی فرۆش (Gumroad / BuyMeACoffee / Stripe)' : 'Buy on External Store'}</span>
+                      <span>{isKu ? 'کڕین لە ماڵپەڕی فرۆش (Gumroad / BuyMeACoffee / Stripe)' : isAr ? 'الشراء عبر المتجر الخارجي' : 'Buy on External Store'}</span>
                     </a>
                   )}
 
@@ -220,7 +259,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                       className="w-full py-2.5 px-4 rounded-xl font-semibold text-xs bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 flex items-center justify-center gap-2 transition-all"
                     >
                       <Globe2 className="w-3.5 h-3.5 text-cyan-400" />
-                      <span>{isKu ? 'بینینی پێشوەختە / دیمۆ (Live Preview)' : 'Live Demo / Preview'}</span>
+                      <span>{isKu ? 'بینینی پێشوەختە / دیمۆ (Live Preview)' : isAr ? 'معاينة مباشرة' : 'Live Demo / Preview'}</span>
                     </a>
                   )}
                 </div>
@@ -231,6 +270,30 @@ export const ProductModal: React.FC<ProductModalProps> = ({
 
           {/* Full Description & Features */}
           <div className="space-y-6 pt-4 border-t border-slate-800/80">
+            {/* Interactive Disk Partition Calculator Preview (zero source code exposed) */}
+            {product.interactiveTool === 'partition-calculator' && (
+              <PartitionCalculator
+                language={language}
+                onJumpToPayment={
+                  product.localPayment
+                    ? () => {
+                        const el = document.getElementById('iraq-payment-section');
+                        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                      }
+                    : undefined
+                }
+              />
+            )}
+
+            {/* Local Iraqi Payment Panel (FIB, FastPay, QiCard) */}
+            {!product.isFree && product.localPayment && (
+              <IraqPaymentBox
+                product={product}
+                language={language}
+                payment={product.localPayment}
+              />
+            )}
+
             {/* Executive CEO & Holding Infographic Progress Dashboard */}
             {(product.progressPercent !== undefined ||
               ['city-management', 'management-erp', 'financial-systems'].includes(product.category) ||

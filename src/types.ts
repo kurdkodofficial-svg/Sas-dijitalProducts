@@ -61,6 +61,19 @@ export interface DigitalProduct {
   // Financial valuation and price history
   priceHistory?: PricePoint[];
   valuationHistory?: PricePoint[];
+  // Optional Iraqi local payment methods (FIB, FastPay, QiCard)
+  localPayment?: LocalPaymentConfig;
+  interactiveTool?: 'partition-calculator';
+}
+
+export interface LocalPaymentConfig {
+  phone: string;
+  priceIQD: number;
+  methods: Array<'FIB' | 'FastPay' | 'QiCard'>;
+  whatsappPhone?: string;
+  noteKu?: string;
+  noteAr?: string;
+  noteEn?: string;
 }
 
 export type CategoryKey = 

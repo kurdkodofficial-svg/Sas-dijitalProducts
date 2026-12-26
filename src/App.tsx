@@ -200,7 +200,41 @@ export default function App() {
         if (cached) {
           const parsed = JSON.parse(cached);
           if (Array.isArray(parsed) && parsed.length > 0) {
-            setProducts(resolveAssetUrls(parsed));
+            const bundled = bundledProducts as DigitalProduct[];
+            const bundledMap = new Map(bundled.map((item) => [item.id, item]));
+            const existingIds = new Set(parsed.map((item: DigitalProduct) => item.id));
+            const removedIds = new Set(['prod-sas4erp-holding-erp']);
+            const filteredParsed = parsed.filter(
+              (cachedItem: DigitalProduct) => !removedIds.has(cachedItem.id)
+            );
+            let changed = filteredParsed.length !== parsed.length;
+
+            const updatedParsed = filteredParsed.map((cachedItem: DigitalProduct) => {
+              const latest = bundledMap.get(cachedItem.id);
+              if (
+                latest?.updatedAt &&
+                (!cachedItem.updatedAt ||
+                  new Date(latest.updatedAt).getTime() > new Date(cachedItem.updatedAt).getTime())
+              ) {
+                changed = true;
+                return latest;
+              }
+              return cachedItem;
+            });
+
+            const missingBundled = bundled.filter((item) => !existingIds.has(item.id));
+            if (missingBundled.length > 0) {
+              changed = true;
+            }
+            const merged = missingBundled.length > 0 ? [...missingBundled, ...updatedParsed] : updatedParsed;
+            if (changed) {
+              try {
+                localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(merged));
+              } catch {
+                // ignore storage quota errors
+              }
+            }
+            setProducts(resolveAssetUrls(merged));
             return;
           }
         }
