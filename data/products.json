@@ -110,6 +110,58 @@
     "clientOrHoldingName": "Shaduman4HoldingERP Group"
   },
   {
+    "id": "prod-telarsazan",
+    "titleKu": "پلاتفۆرمی Telarsazan – تەلارسازان | ئەندازیاری بیناسازی و تەلارسازی",
+    "titleAr": "منصة Telarsazan – تەلارسازان | العمارة والهندسة المعمارية",
+    "titleEn": "Telarsazan — تەلارسازان | Architecture & Engineering",
+    "descriptionKu": "ماڵپەڕ و پلاتفۆرمی Telarsazan (تەلارسازان) بۆ تەلارسازی، دیزاینی ناوەوە، خانووبەرە و میوانداری و پڕۆژە فەرهەنگییەکان، لەگەڵ ئامرازەکانی ئەندازیاری بیناسازی و خەمڵاندن بە سێ زمان (کوردی، عەرەبی، ئینگلیزی).",
+    "descriptionAr": "موقع ومنصة Telarsazan (تەلارسازان) للتصميم المعماري، التصميم الداخلي، المشاريع السكنية والفندقية والثقافية، مع أدوات الهندسة الإنشائية والتقدير بثلاث لغات (العربية، الكردية، الإنجليزية).",
+    "descriptionEn": "Explore Telarsazan (تەلارسازان) for residential, hospitality, and cultural architecture, interior design, and building engineering tools in English, Kurdish, and Arabic.",
+    "category": "websites",
+    "price": 0,
+    "currency": "USD",
+    "isFree": true,
+    "fileType": "Web Platform (وێبسایت و پلاتفۆرم)",
+    "fileSize": "Cloud Live",
+    "rating": 5,
+    "reviewsCount": 16,
+    "downloadUrl": "https://github.com/kurdkodofficial-svg/-Telarsazan",
+    "purchaseUrl": "https://kurdkodofficial-svg.github.io/-Telarsazan/",
+    "demoUrl": "https://kurdkodofficial-svg.github.io/-Telarsazan/",
+    "imageUrl": "./images/telarsazan-preview.jpg",
+    "tags": [
+      "Telarsazan",
+      "تەلارسازان",
+      "Architecture",
+      "Engineering",
+      "Interior Design",
+      "ئەندازیاری بیناسازی"
+    ],
+    "features": [
+      "دیزاینی تەلارسازی، دیزاینی ناوەوە و پڕۆژەکانی نیشتەجێبوون، میوانداری و فەرهەنگی",
+      "ئامرازەکانی ئەندازیاری بیناسازی، هەماهەنگی پێکهاتەیی (Structural) و خەمڵاندن",
+      "پشتگیری تەواوی سێ زمان (کوردی، عەرەبی، ئینگلیزی) و PWA",
+      "بڵاوکراوەی ڕاستەوخۆ و بێبەرامبەر لەسەر GitHub Pages"
+    ],
+    "seoKeywords": [
+      "telarsazan",
+      "تەلارسازان",
+      "ئەندازیاری بیناسازی",
+      "architecture kurdistan",
+      "building engineering",
+      "الهندسة المعمارية"
+    ],
+    "createdAt": "2026-12-26T13:49:00.000Z",
+    "updatedAt": "2026-12-26T13:49:00.000Z",
+    "featured": true,
+    "progressPercent": 96,
+    "targetDeadline": "2026-12-31",
+    "projectStatus": "live",
+    "milestonesTotal": 10,
+    "milestonesCompleted": 10,
+    "clientOrHoldingName": "Telarsazan Studio"
+  },
+  {
     "id": "prod-kurd-market-hub",
     "titleKu": "پلاتفۆرمی Kurd Market Hub – بازاڕی کوردستان",
     "titleAr": "منصة Kurd Market Hub – دليل وأسواق كوردستان",
