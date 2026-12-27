@@ -131,10 +131,20 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 alt={title}
                 className="w-full h-auto aspect-square sm:aspect-[4/3] object-cover object-center group-hover:scale-102 transition-transform duration-500"
               />
-              <div className="absolute top-3 left-3 bg-slate-950/90 backdrop-blur-md px-3 py-1.5 rounded-xl border border-slate-800 text-xs font-black text-indigo-400 flex flex-col items-start">
-                <span dir="ltr">
-                  {product.isFree ? (isKu ? 'خۆڕایی' : isAr ? 'مجاناً' : 'FREE') : `$${product.price?.toFixed(2)}`}
-                </span>
+              <div className="absolute top-3 left-3 bg-slate-950/90 backdrop-blur-md px-3 py-1.5 rounded-xl border border-slate-800 text-xs font-black flex flex-col items-start">
+                {product.isFree ? (
+                  <span className="text-emerald-400">
+                    {isKu ? 'خۆڕایی' : isAr ? 'مجاناً' : 'FREE'}
+                  </span>
+                ) : !product.price || product.price <= 0 ? (
+                  <span className="text-amber-300">
+                    {isKu ? 'نرخ لە ناو پلاتفۆرم' : isAr ? 'السعر داخل المنصة' : 'Pricing Inside'}
+                  </span>
+                ) : (
+                  <span className="text-indigo-400" dir="ltr">
+                    ${product.price?.toFixed(2)}
+                  </span>
+                )}
                 {!product.isFree && product.localPayment?.priceIQD && (
                   <span className="text-[10px] font-mono text-emerald-300" dir="ltr">
                     {product.localPayment.priceIQD.toLocaleString('en-US')} IQD
@@ -247,7 +257,11 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                       className="w-full py-3 px-4 rounded-xl font-bold text-sm bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-900/30 flex items-center justify-center gap-2 transition-all hover:scale-[1.01]"
                     >
                       <ExternalLink className="w-4 h-4" />
-                      <span>{isKu ? 'کڕین لە ماڵپەڕی فرۆش (Gumroad / BuyMeACoffee / Stripe)' : isAr ? 'الشراء عبر المتجر الخارجي' : 'Buy on External Store'}</span>
+                      <span>
+                        {!product.price || product.price <= 0
+                          ? (isKu ? 'کردنەوەی پلاتفۆرم و بینینی نرخەکان' : isAr ? 'فتح المنصة وعرض الأسعار' : 'Open Platform & Pricing')
+                          : (isKu ? 'کڕین لە ماڵپەڕی فرۆش (Gumroad / BuyMeACoffee / Stripe)' : isAr ? 'الشراء عبر المتجر الخارجي' : 'Buy on External Store')}
+                      </span>
                     </a>
                   )}
 
@@ -493,7 +507,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                     S
                   </span>
                   <span className="text-slate-300 font-medium">
-                    {typeof window !== 'undefined' ? window.location.host : 'Sas-dijitalProducts.com'}
+                    {typeof window !== 'undefined' ? window.location.host : 'Shaduman-DijitalProducts.com'}
                   </span>
                   <span className="text-slate-500">› products › {product.id}</span>
                   <ExternalLink className="w-3 h-3 text-slate-500 ms-1" />
@@ -508,7 +522,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                     className="text-blue-400 hover:text-blue-300 hover:underline inline-flex items-center gap-1.5"
                     title={isKu ? 'کلیک بکە بۆ کردنەوەی ڕاستەوخۆ' : 'Click to open live product'}
                   >
-                    <span>{title} | Sas-dijitalProducts</span>
+                    <span>{title} | Shaduman-DijitalProducts</span>
                     <ExternalLink className="w-3.5 h-3.5 opacity-70" />
                   </a>
                 </h4>
@@ -518,7 +532,13 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                   <span>★★★★★</span>
                   <span>{product.rating || 5.0} ({product.reviewsCount || 1})</span>
                   <span className="text-slate-600">•</span>
-                  <span className="text-emerald-400 font-semibold">{product.isFree ? (isKu ? 'بێبەرامبەر (Free)' : 'Free') : `$${product.price?.toFixed(2)}`}</span>
+                  <span className={product.isFree ? 'text-emerald-400 font-semibold' : !product.price || product.price <= 0 ? 'text-amber-300 font-semibold' : 'text-indigo-300 font-semibold'}>
+                    {product.isFree
+                      ? (isKu ? 'بێبەرامبەر (Free)' : isAr ? 'مجاني' : 'Free')
+                      : !product.price || product.price <= 0
+                      ? (isKu ? 'نرخ لە ناو پلاتفۆرم' : isAr ? 'السعر داخل المنصة' : 'Pricing Inside')
+                      : `$${product.price?.toFixed(2)}`}
+                  </span>
                   <span className="text-slate-600">•</span>
                   <span className="text-slate-400">{isKu ? 'بەردەستە (In stock)' : 'In stock'}</span>
                 </div>

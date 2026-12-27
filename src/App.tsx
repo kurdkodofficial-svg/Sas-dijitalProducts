@@ -543,7 +543,7 @@ export default function App() {
       try {
         const link = document.createElement('a');
         link.href = `/api/export/${format}`;
-        link.setAttribute('download', `sas-dijitalproducts-${format === 'csv' ? 'export' : 'backup'}-${dateStr}.${format}`);
+        link.setAttribute('download', `shaduman-dijitalproducts-${format === 'csv' ? 'export' : 'backup'}-${dateStr}.${format}`);
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
@@ -562,7 +562,7 @@ export default function App() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `sas-dijitalproducts-backup-${dateStr}.json`;
+      a.download = `shaduman-dijitalproducts-backup-${dateStr}.json`;
       a.click();
       URL.revokeObjectURL(url);
     } else {
@@ -604,7 +604,7 @@ export default function App() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `sas-dijitalproducts-export-${dateStr}.csv`;
+      a.download = `shaduman-dijitalproducts-export-${dateStr}.csv`;
       a.click();
       URL.revokeObjectURL(url);
     }
@@ -640,7 +640,7 @@ export default function App() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "ItemList",
-            "name": "Sas-dijitalProducts Catalog",
+            "name": "Shaduman-DijitalProducts Catalog",
             "itemListElement": products.map((p, index) => ({
               "@type": "ListItem",
               "position": index + 1,
@@ -1155,7 +1155,7 @@ export default function App() {
               S
             </div>
             <div>
-              <div className="font-bold text-slate-200">Sas-dijitalProducts</div>
+              <div className="font-bold text-slate-200">Shaduman-DijitalProducts</div>
               <div className="text-[11px] text-slate-500">
                 {isKu ? 'مافی کۆپی پارێزراوە بۆ خاوەنی پڕۆژە' : 'All rights reserved © 2026'}
               </div>

@@ -62,7 +62,7 @@ export const Hero: React.FC<HeroProps> = ({
               <>
                 هەموو ماڵپەڕ و پلاتفۆرمەکانت لە{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-cyan-300 to-emerald-400">
-                  Sas-dijitalProducts
+                  Shaduman-DijitalProducts
                 </span>
                 ، ئامادە بۆ ڕیزبەندی لە گووگڵ
               </>
@@ -70,7 +70,7 @@ export const Hero: React.FC<HeroProps> = ({
               <>
                 كافة مواقعك وأنظمتك الرقمية في{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-cyan-300 to-emerald-400">
-                  Sas-dijitalProducts
+                  Shaduman-DijitalProducts
                 </span>
                 ، جاهزة للأرشفة والظهور في جوجل
               </>
@@ -78,7 +78,7 @@ export const Hero: React.FC<HeroProps> = ({
               <>
                 All Your Websites & Platforms in{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-cyan-300 to-emerald-400">
-                  Sas-dijitalProducts
+                  Shaduman-DijitalProducts
                 </span>
                 , Google Search Ready
               </>

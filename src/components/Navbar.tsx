@@ -54,8 +54,8 @@ export const Navbar: React.FC<NavbarProps> = ({
 
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="text-xl sm:text-2xl font-black tracking-tight text-white flex items-center gap-1.5">
-                  Sas<span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-cyan-400 to-emerald-400">-dijitalProducts</span>
+                <h1 className="text-lg sm:text-xl lg:text-2xl font-black tracking-tight text-white flex items-center whitespace-nowrap">
+                  Shaduman<span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-cyan-400 to-emerald-400">-DijitalProducts</span>
                 </h1>
                 <span className="hidden md:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
                   <ShieldCheck className="w-3 h-3 text-emerald-400" />

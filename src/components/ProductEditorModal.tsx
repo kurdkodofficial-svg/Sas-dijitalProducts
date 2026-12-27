@@ -253,7 +253,7 @@ export const ProductEditorModal: React.FC<ProductEditorModalProps> = ({
               <span>{product ? (isKu ? 'دەستکاریکردنی بەرهەم' : 'Edit Digital Product') : (isKu ? 'زیادکردنی بەرهەمی نوێ' : 'Add New Digital Product')}</span>
             </h3>
             <p className="text-xs text-slate-400">
-              {isKu ? 'بەرهەمەکە ڕاستەوخۆ بەستەرەکانی گووگڵ و پەڕگەکانی چالاک دەبێت' : 'Instantly published to Sas-dijitalProducts with Google metadata'}
+              {isKu ? 'بەرهەمەکە ڕاستەوخۆ بەستەرەکانی گووگڵ و پەڕگەکانی چالاک دەبێت' : 'Instantly published to Shaduman-DijitalProducts with Google metadata'}
             </p>
           </div>
 

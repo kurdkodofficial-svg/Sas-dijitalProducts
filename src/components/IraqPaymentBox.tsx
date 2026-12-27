@@ -107,10 +107,10 @@ export const IraqPaymentBox: React.FC<IraqPaymentBoxProps> = ({
   };
 
   const receiptText = isKu
-    ? `داواکاری پشتڕاستکردنەوەی پارەدان - Sas-dijitalProducts\nبەرهەم: ${productTitle}\nبڕی پارە: $${product.price.toFixed(2)} (${formattedIQD} IQD)\nڕێگای پارەدان: ${meta.nameKu}\nبۆ ژمارە: ${payment.phone}\nناوی نێرەر: ${customerName || '-'}\nژمارەی مامەڵە (Reference ID): ${referenceId || '-'}\nئیمەیڵ / واتساپ / تلگرام بۆ ناردنی فایل: ${contactInfo || '-'}`
+    ? `داواکاری پشتڕاستکردنەوەی پارەدان - Shaduman-DijitalProducts\nبەرهەم: ${productTitle}\nبڕی پارە: $${product.price.toFixed(2)} (${formattedIQD} IQD)\nڕێگای پارەدان: ${meta.nameKu}\nبۆ ژمارە: ${payment.phone}\nناوی نێرەر: ${customerName || '-'}\nژمارەی مامەڵە (Reference ID): ${referenceId || '-'}\nئیمەیڵ / واتساپ / تلگرام بۆ ناردنی فایل: ${contactInfo || '-'}`
     : isAr
-    ? `طلب تأكيد الدفع - Sas-dijitalProducts\nالمنتج: ${productTitle}\nالمبلغ: $${product.price.toFixed(2)} (${formattedIQD} IQD)\nطريقة الدفع: ${meta.nameAr}\nإلى الرقم: ${payment.phone}\nاسم المرسل: ${customerName || '-'}\nرقم العملية (Reference ID): ${referenceId || '-'}\nالتواصل لإرسال الملف: ${contactInfo || '-'}`
-    : `Payment Confirmation Request - Sas-dijitalProducts\nProduct: ${productTitle}\nAmount: $${product.price.toFixed(2)} (${formattedIQD} IQD)\nMethod: ${meta.nameEn}\nRecipient: ${payment.phone}\nSender Name: ${customerName || '-'}\nTransaction Ref ID: ${referenceId || '-'}\nDelivery Contact: ${contactInfo || '-'}`;
+    ? `طلب تأكيد الدفع - Shaduman-DijitalProducts\nالمنتج: ${productTitle}\nالمبلغ: $${product.price.toFixed(2)} (${formattedIQD} IQD)\nطريقة الدفع: ${meta.nameAr}\nإلى الرقم: ${payment.phone}\nاسم المرسل: ${customerName || '-'}\nرقم العملية (Reference ID): ${referenceId || '-'}\nالتواصل لإرسال الملف: ${contactInfo || '-'}`
+    : `Payment Confirmation Request - Shaduman-DijitalProducts\nProduct: ${productTitle}\nAmount: $${product.price.toFixed(2)} (${formattedIQD} IQD)\nMethod: ${meta.nameEn}\nRecipient: ${payment.phone}\nSender Name: ${customerName || '-'}\nTransaction Ref ID: ${referenceId || '-'}\nDelivery Contact: ${contactInfo || '-'}`;
 
   const handleCopyReceipt = () => {
     navigator.clipboard.writeText(receiptText);

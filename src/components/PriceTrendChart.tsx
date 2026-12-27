@@ -400,7 +400,7 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({ product, langu
           </div>
 
           <div className="font-mono text-slate-300">
-            {product.clientOrHoldingName ? `🏢 ${product.clientOrHoldingName}` : 'Sas-dijitalProducts'}
+            {product.clientOrHoldingName ? `🏢 ${product.clientOrHoldingName}` : 'Shaduman-DijitalProducts'}
           </div>
         </div>
 

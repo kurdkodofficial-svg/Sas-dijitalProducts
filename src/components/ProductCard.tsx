@@ -151,6 +151,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               <span className="px-2.5 py-1 rounded-lg text-xs font-black bg-emerald-500 text-slate-950 shadow-md">
                 {isKu ? 'بێ بەرامبەر (خۆڕایی)' : isAr ? 'مجاني' : 'FREE'}
               </span>
+            ) : !product.price || product.price <= 0 ? (
+              <span className="px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-950/90 text-amber-300 border border-amber-500/40 backdrop-blur-md shadow-md">
+                {isKu ? 'نرخ لە ناو پلاتفۆرم' : isAr ? 'السعر داخل المنصة' : 'Pricing Inside'}
+              </span>
             ) : (
               <div className="flex flex-col items-end gap-0.5">
                 <span className="px-2.5 py-1 rounded-lg text-xs font-black bg-indigo-600 text-white shadow-md font-mono" dir="ltr">
@@ -340,10 +344,14 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 py-2.5 px-3 rounded-xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-all shadow-md shadow-indigo-600/30 hover:scale-[1.02]"
-              title={isKu ? 'کڕینی دەستبەجێ بەستەر' : isAr ? 'شراء فوري' : 'Instant Buy Now'}
+              title={isKu ? 'کردنەوەی تاقیکردنەوە و مۆڵەتی بازرگانی' : isAr ? 'تجربة المنصة وطلب الترخيص' : 'Try & License Platform'}
             >
               <ExternalLink className="w-3.5 h-3.5" />
-              <span>{isKu ? 'کڕینی ئێستا (Buy Now)' : isAr ? 'شراء الآن' : 'Buy Now'}</span>
+              <span>
+                {!product.price || product.price <= 0
+                  ? (isKu ? 'تاقیکردنەوە / داواکردنی مۆڵەت' : isAr ? 'تجربة / طلب ترخيص' : 'Start Trial / License')
+                  : (isKu ? 'کڕینی ئێستا (Buy Now)' : isAr ? 'شراء الآن' : 'Buy Now')}
+              </span>
             </a>
           )}
 

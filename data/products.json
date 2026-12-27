@@ -1,5 +1,110 @@
 [
   {
+    "id": "prod-shaduman-sos",
+    "titleKu": "ئەپی فریاکەوتنی بەساڵاچووان (Shaduman SOS) – خۆڕایی لەڕاهی خوا",
+    "titleAr": "تطبيق الطوارئ لكبار السن (Shaduman SOS) – مجاني لوجه الله",
+    "titleEn": "Shaduman SOS Web App – Free Emergency Alert for Seniors",
+    "descriptionKu": "وێب ئەپێکی مرۆیی و بە خۆڕایی (لەڕاهی خوا) تایبەت بە بەساڵاچووانمان. لە کاتی پێویست و فریاکەوتندا، بە تەنها پەنجەدانێک لە دووگمەی SOS یان ناردنی نامەی دەنگی، دەستبەجێ پۆلیس، ئەمبوڵانس و نزیکترین کەسانی خێزان ئاگادار دەکرێنەوە.",
+    "descriptionAr": "تطبيق ويب إنساني مجاني بالكامل (لوجه الله) مخصص لكبار السن. عند الحاجة والطوارئ، يكفي الضغط على زر SOS أو إرسال رسالة صوتية ليتم إشعار الشرطة والإسعاف وأقرب شخص من العائلة فوراً.",
+    "descriptionEn": "A completely free humanitarian emergency web app dedicated to elderly citizens. In urgent moments, a single tap on the SOS button or a quick voice alert immediately notifies police, ambulance services, and the closest family contact.",
+    "category": "websites",
+    "price": 0,
+    "currency": "USD",
+    "isFree": true,
+    "fileType": "Web App (SOS Emergency)",
+    "fileSize": "Cloud Live",
+    "rating": 5,
+    "reviewsCount": 25,
+    "downloadUrl": "",
+    "purchaseUrl": "https://shaduman-sos-web-app-1zxm.bolt.host/",
+    "demoUrl": "https://shaduman-sos-web-app-1zxm.bolt.host/",
+    "imageUrl": "./images/shaduman-sos.jpg",
+    "tags": [
+      "Shaduman SOS",
+      "Emergency",
+      "Elderly Care",
+      "بەساڵاچووان",
+      "فریاکەوتن",
+      "Voice Alert",
+      "خۆڕایی"
+    ],
+    "features": [
+      "تەنها بە یەک پەنجەدان لە دووگمەی SOS ئاگادارکردنەوەی دەستبەجێ دەدرێت",
+      "ناردنی دەنگ و پەیامی خێرا لە کاتی پێویستدا بە شێوەیەکی زۆر سادە بۆ بەساڵاچووان",
+      "ئاگادارکردنەوەی پۆلیس، ئەمبوڵانس و نزیکترین کەسی خێزان",
+      "بە تەواوی خۆڕایی و بەبێ هیچ تێچوویەک (لەڕاهی خوا)"
+    ],
+    "seoKeywords": [
+      "shaduman sos",
+      "sos web app",
+      "emergency alert elderly",
+      "ئەپی فریاکەوتن",
+      "بەساڵاچووان",
+      "تطبيق طوارئ لكبار السن"
+    ],
+    "createdAt": "2026-12-27T06:57:00.000Z",
+    "updatedAt": "2026-12-27T06:57:00.000Z",
+    "featured": true,
+    "progressPercent": 100,
+    "targetDeadline": "2026-12-31",
+    "projectStatus": "live",
+    "milestonesTotal": 8,
+    "milestonesCompleted": 8,
+    "clientOrHoldingName": "Shaduman Humanitarian Initiative"
+  },
+  {
+    "id": "prod-kurdistan-iraq-market",
+    "titleKu": "بازاڕی کوردستان و عێراق – پلاتفۆرمی هاوشێوەی عەلیبابا (B2B/B2C)",
+    "titleAr": "سوق كوردستان والعراق – منصة تجارية على غرار علي بابا (B2B/B2C)",
+    "titleEn": "Kurdistan & Iraq Marketplace – Alibaba-Style Business & Trade Hub",
+    "descriptionKu": "پلاتفۆرمێکی ئۆنلاینی گەورە و هاوشێوەی Alibaba بۆ کوردستان و عێراق بۆ دۆزینەوە و ناساندنی خاوەنکار، کۆمپانیا و پیشە جیاوازەکان لە هەولێر، سلێمانی، دهۆک، کەرکوک، هەڵەبجە، زاخۆ و تەواوی عێراق لە بوارەکانی ئەلیکترۆنیات، جل و بەرگ، خواردن، خانووبەرە، ئۆتۆمبێل، کشتوکاڵ، پیشەسازی و خزمەتگوزاری.",
+    "descriptionAr": "منصة إلكترونية شاملة على غرار علي بابا (Alibaba) لكوردستان والعراق لاكتشاف والتواصل مع أصحاب الأعمال والشركات والمهن المختلفة في أربيل، السليمانية، دهوك، كركوك، حلبجة، زاخو وكافة محافظات العراق في مجالات الإلكترونيات والملابس والغذاء والعقارات والسيارات والصناعة والخدمات.",
+    "descriptionEn": "An Alibaba-style online marketplace and business directory built for Kurdistan and Iraq, connecting suppliers, shops, and service providers across Erbil, Sulaymaniyah, Duhok, Kirkuk, Halabja, Zakho, and nationwide across Iraq.",
+    "category": "websites",
+    "price": 0,
+    "currency": "USD",
+    "isFree": false,
+    "fileType": "Web Marketplace Platform",
+    "fileSize": "Cloud Live",
+    "rating": 5,
+    "reviewsCount": 19,
+    "downloadUrl": "",
+    "purchaseUrl": "https://copy-ce79ed5c.base44.app/",
+    "demoUrl": "https://copy-ce79ed5c.base44.app/",
+    "imageUrl": "./images/kurdistan-b2b-market.jpg",
+    "tags": [
+      "Kurdistan Marketplace",
+      "Iraq Business",
+      "Alibaba Style",
+      "بازاڕی کوردستان",
+      "B2B & B2C",
+      "هەولێر سلێمانی دهۆک"
+    ],
+    "features": [
+      "پلاتفۆرمی هاوشێوەی Alibaba بۆ بەستنەوەی کڕیاران، فرۆشگاکان و خاوەنکاران لە کوردستان و عێراق",
+      "پشتگیری شارەکانی هەولێر، سلێمانی، دهۆک، کەرکوک، هەڵەبجە، زاخۆ، ڕانیە، کۆیە و تەواوی عێراق",
+      "بەشەکانی ئەلیکترۆنیات، جل و بەرگ، خواردن، خانووبەرە، ئۆتۆمبێل، تەکنەلۆجیا، کشتوکاڵ و پیشەسازی",
+      "بڵاوکردنەوە و گەڕانی خێرا بە زمانی کوردی لەسەر مۆبایل و کۆمپیوتەر"
+    ],
+    "seoKeywords": [
+      "بازاڕی کوردستان",
+      "kurdistan marketplace",
+      "alibaba kurdistan iraq",
+      "پیشەکانی کوردستان",
+      "سوق كوردستان والعراق",
+      "business directory iraq"
+    ],
+    "createdAt": "2026-12-27T07:14:00.000Z",
+    "updatedAt": "2026-12-27T07:14:00.000Z",
+    "featured": true,
+    "progressPercent": 95,
+    "targetDeadline": "2026-12-31",
+    "projectStatus": "live",
+    "milestonesTotal": 10,
+    "milestonesCompleted": 9,
+    "clientOrHoldingName": "Kurdistan & Iraq Trade Hub"
+  },
+  {
     "id": "prod-sas-partition-splitter",
     "titleKu": "بەرنامەی SAS Partition Splitter Pro – دابەشکردنی سەلامەتی هارد (1 → 3)",
     "titleAr": "برنامج SAS Partition Splitter Pro – تقسيم القرص بأمان (1 ← 3)",
@@ -67,8 +172,8 @@
     "category": "management-erp",
     "price": 0,
     "currency": "USD",
-    "isFree": true,
-    "fileType": "Web ERP Platform (Cloudflare)",
+    "isFree": false,
+    "fileType": "Web ERP Platform (14-Day Trial)",
     "fileSize": "Cloud Live",
     "rating": 5,
     "reviewsCount": 20,
@@ -81,12 +186,12 @@
       "Cloudflare Pages",
       "Holding ERP",
       "Multi-Company",
-      "Finance & HR",
-      "Procurement",
+      "Commercial License",
+      "14-Day Trial",
       "USD / IQD"
     ],
     "features": [
-      "بەستەری ڕاستەوخۆ و فەرمی لەسەر shaduman4holdingerp.pages.dev",
+      "تاقیکردنەوەی ١٤ ڕۆژە پێش کڕینی مۆڵەتی بازرگانی (Commercial License Key)",
       "داشبۆردی ناوەندیی هۆڵدینگ، پەسەندکردنی کڕینی خاوەن هۆڵدینگ و پشکنینی مەترسی بە AI",
       "مۆدیۆلی دارایی و ژمێریاری، کڕین، کۆگا (Warehouse) و گۆڕینی دراوی USD / IQD",
       "پشتگیری تەواوی سێ زمان (کوردی، عەرەبی، ئینگلیزی) و هاوکاتکردنی هەوری (Cloud Sync)"
@@ -100,7 +205,7 @@
       "نظام ERP للمجموعات القابضة"
     ],
     "createdAt": "2026-12-26T09:01:00.000Z",
-    "updatedAt": "2026-12-26T09:01:00.000Z",
+    "updatedAt": "2026-12-26T15:29:00.000Z",
     "featured": true,
     "progressPercent": 98,
     "targetDeadline": "2026-12-31",
@@ -120,7 +225,7 @@
     "category": "websites",
     "price": 0,
     "currency": "USD",
-    "isFree": true,
+    "isFree": false,
     "fileType": "Web Platform (No-Code PWA)",
     "fileSize": "Cloud Live",
     "rating": 5,
@@ -153,7 +258,7 @@
       "magic4database"
     ],
     "createdAt": "2026-12-26T15:25:00.000Z",
-    "updatedAt": "2026-12-26T15:25:00.000Z",
+    "updatedAt": "2026-12-26T15:31:00.000Z",
     "featured": true,
     "progressPercent": 96,
     "targetDeadline": "2026-12-31",
@@ -173,7 +278,7 @@
     "category": "websites",
     "price": 0,
     "currency": "USD",
-    "isFree": true,
+    "isFree": false,
     "fileType": "Web Platform (وێبسایت و پلاتفۆرم)",
     "fileSize": "Cloud Live",
     "rating": 5,
@@ -194,7 +299,7 @@
       "دیزاینی تەلارسازی، دیزاینی ناوەوە و پڕۆژەکانی نیشتەجێبوون، میوانداری و فەرهەنگی",
       "ئامرازەکانی ئەندازیاری بیناسازی، هەماهەنگی پێکهاتەیی (Structural) و خەمڵاندن",
       "پشتگیری تەواوی سێ زمان (کوردی، عەرەبی، ئینگلیزی) و PWA",
-      "بڵاوکراوەی ڕاستەوخۆ و بێبەرامبەر لەسەر GitHub Pages"
+      "بڵاوکراوەی ڕاستەوخۆ و ئامادە لەسەر GitHub Pages"
     ],
     "seoKeywords": [
       "telarsazan",
@@ -205,7 +310,7 @@
       "الهندسة المعمارية"
     ],
     "createdAt": "2026-12-26T13:49:00.000Z",
-    "updatedAt": "2026-12-26T13:49:00.000Z",
+    "updatedAt": "2026-12-26T15:31:00.000Z",
     "featured": true,
     "progressPercent": 96,
     "targetDeadline": "2026-12-31",
@@ -225,7 +330,7 @@
     "category": "websites",
     "price": 0,
     "currency": "USD",
-    "isFree": true,
+    "isFree": false,
     "fileType": "Web Platform (وێبسایت و پلاتفۆرم)",
     "fileSize": "Cloud Live",
     "rating": 5,
@@ -246,7 +351,7 @@
       "پلاتفۆرمێکی ئۆنلاین بۆ دۆزینەوە و ناساندنی خاوەنکار و پیشە جیاوازەکانی کوردستان",
       "پۆلێنکردنی وردی کایە بازرگانییەکان و بەستەری ڕاستەوخۆ",
       "کارکردنی خێرا لەسەر هەموو جۆرە مۆبایل و شاشەیەکی کۆمپیوتەر",
-      "دەستڕاگەیشتنی ڕاستەوخۆ و بێبەرامبەر بە پلاتفۆرمەکە"
+      "دەستڕاگەیشتنی ڕاستەوخۆ بە پلاتفۆرمەکە لە هەر شوێنێکەوە"
     ],
     "seoKeywords": [
       "kurd market hub",
@@ -256,6 +361,7 @@
       "kurdish marketplace"
     ],
     "createdAt": "2026-11-05T13:04:00.000Z",
+    "updatedAt": "2026-12-26T15:31:00.000Z",
     "featured": true,
     "progressPercent": 92,
     "targetDeadline": "2026-12-31",

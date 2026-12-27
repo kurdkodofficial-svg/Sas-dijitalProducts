@@ -29,7 +29,7 @@ const ai = new GoogleGenAI({
   },
 });
 
-// Default initial products demonstrating Sas-dijitalProducts catalogue
+// Default initial products demonstrating Shaduman-DijitalProducts catalogue
 // Store starts clean with 0 fake products, ready for user's real digital products
 const DEFAULT_PRODUCTS: unknown[] = [];
 
@@ -130,7 +130,7 @@ app.get('/api/export/json', (req, res) => {
     const products = getProducts();
     const dateStr = new Date().toISOString().split('T')[0];
     res.setHeader('Content-Type', 'application/json');
-    res.setHeader('Content-Disposition', `attachment; filename="sas-dijitalproducts-backup-${dateStr}.json"`);
+    res.setHeader('Content-Disposition', `attachment; filename="shaduman-dijitalproducts-backup-${dateStr}.json"`);
     res.send(JSON.stringify(products, null, 2));
   } catch (error) {
     res.status(500).json({ success: false, error: 'Failed to export JSON' });
@@ -177,7 +177,7 @@ app.get('/api/export/csv', (req, res) => {
     ].join(','));
     const csv = '\uFEFF' + [headers.join(','), ...rows].join('\r\n');
     res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-    res.setHeader('Content-Disposition', `attachment; filename="sas-dijitalproducts-export-${dateStr}.csv"`);
+    res.setHeader('Content-Disposition', `attachment; filename="shaduman-dijitalproducts-export-${dateStr}.csv"`);
     res.send(csv);
   } catch (error) {
     res.status(500).json({ success: false, error: 'Failed to export CSV' });
@@ -317,7 +317,7 @@ app.post('/api/generate-product-content', async (req, res) => {
       });
     }
 
-    const systemPrompt = `You are a world-class digital product copywriter and SEO specialist for "Sas-dijitalProducts".
+    const systemPrompt = `You are a world-class digital product copywriter and SEO specialist for "Shaduman-DijitalProducts".
 You create high-converting, professional, appealing digital product copy tailored for Kurdish and international creators.
 Generate a valid JSON object matching this schema:
 {
@@ -327,7 +327,7 @@ Generate a valid JSON object matching this schema:
   "descriptionEn": "Engaging 2-3 paragraph product description in English",
   "features": ["Feature 1 in Kurdish", "Feature 2 in Kurdish", "Feature 3 in Kurdish", "Feature 4 in Kurdish"],
   "tags": ["Tag1", "Tag2", "Tag3", "Tag4", "Tag5"],
-  "seoTitle": "SEO title under 60 characters with branding | Sas-dijitalProducts",
+  "seoTitle": "SEO title under 60 characters with branding | Shaduman-DijitalProducts",
   "seoDescription": "SEO meta description under 155 characters focused on search click-through rate",
   "suggestedPrice": 19.99
 }
@@ -425,7 +425,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`🚀 Sas-dijitalProducts server running on http://0.0.0.0:${PORT}`);
+    console.log(`🚀 Shaduman-DijitalProducts server running on http://0.0.0.0:${PORT}`);
   });
 }
 

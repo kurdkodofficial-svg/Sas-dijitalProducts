@@ -71,7 +71,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
       "description": sampleProduct.descriptionKu || sampleProduct.descriptionEn,
       "brand": {
         "@type": "Brand",
-        "name": "Sas-dijitalProducts"
+        "name": "Shaduman-DijitalProducts"
       },
       "aggregateRating": {
         "@type": "AggregateRating",
@@ -106,7 +106,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
     const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(products, null, 2));
     const downloadAnchor = document.createElement('a');
     downloadAnchor.setAttribute("href", dataStr);
-    downloadAnchor.setAttribute("download", `sas-dijitalproducts-backup-${new Date().toISOString().split('T')[0]}.json`);
+    downloadAnchor.setAttribute("download", `shaduman-dijitalproducts-backup-${new Date().toISOString().split('T')[0]}.json`);
     document.body.appendChild(downloadAnchor);
     downloadAnchor.click();
     downloadAnchor.remove();
@@ -240,7 +240,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
         {/* Tab Contents */}
         <div className="p-6 sm:p-8 max-h-[70vh] overflow-y-auto space-y-6">
 
-          {/* TAB 0: GSC & Domain Verification Guide (Sas-dijitalProducts.com) */}
+          {/* TAB 0: GSC & Domain Verification Guide (Shaduman-DijitalProducts.com) */}
           {activeTab === 'gsc-domain' && (
             <div className="space-y-6">
               
@@ -253,10 +253,10 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                     </span>
                     <div>
                       <h4 className="text-base font-bold text-white">
-                        {isKu ? 'ڕێبەری سەلماندنی خاوەندارێتی دۆمەین بۆ Sas-dijitalProducts.com' : 'Domain Ownership Verification Guide (Sas-dijitalProducts.com)'}
+                        {isKu ? 'ڕێبەری سەلماندنی خاوەندارێتی دۆمەین بۆ Shaduman-DijitalProducts.com' : 'Domain Ownership Verification Guide (Shaduman-DijitalProducts.com)'}
                       </h4>
                       <p className="text-xs text-slate-300">
-                        Target Domain: <span className="font-mono text-emerald-400 font-bold">Sas-dijitalProducts.com</span> • Live Sitemap: <span className="font-mono text-cyan-400">https://Sas-dijitalProducts.com/sitemap.xml</span>
+                        Target Domain: <span className="font-mono text-emerald-400 font-bold">Shaduman-DijitalProducts.com</span> • Live Sitemap: <span className="font-mono text-cyan-400">https://Shaduman-DijitalProducts.com/sitemap.xml</span>
                       </p>
                     </div>
                   </div>
@@ -290,7 +290,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                         </>
                       ) : (
                         <>
-                          Choose <strong>Domain</strong> property type in Search Console. This covers all subdomains (www, shop) and protocols (http, https) for <strong>Sas-dijitalProducts.com</strong>.
+                          Choose <strong>Domain</strong> property type in Search Console. This covers all subdomains (www, shop) and protocols (http, https) for <strong>Shaduman-DijitalProducts.com</strong>.
                         </>
                       )}
                     </p>
@@ -299,7 +299,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
 
                 <div className="p-3 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between text-xs">
                   <span className="text-slate-400">Domain to enter:</span>
-                  <span className="font-mono text-emerald-400 font-bold">Sas-dijitalProducts.com</span>
+                  <span className="font-mono text-emerald-400 font-bold">Shaduman-DijitalProducts.com</span>
                 </div>
               </div>
 
@@ -315,7 +315,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                     </h5>
                     <p className="text-xs text-slate-400 leading-relaxed">
                       {isKu 
-                        ? 'گووگڵ چەندین ڕێگەت پێدەدات بۆ سەلماندنی ئەوەی تۆ خاوەنی دۆمەینی Sas-dijitalProducts.com یت:' 
+                        ? 'گووگڵ چەندین ڕێگەت پێدەدات بۆ سەلماندنی ئەوەی تۆ خاوەنی دۆمەینی Shaduman-DijitalProducts.com یت:' 
                         : 'Choose the most convenient verification method for your setup:'}
                     </p>
                   </div>
@@ -330,7 +330,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                     </span>
                     <button
                       onClick={() => {
-                        navigator.clipboard.writeText('google-site-verification=sas-dijitalproducts-domain-token-2026');
+                        navigator.clipboard.writeText('google-site-verification=shaduman-dijitalproducts-domain-token-2026');
                         setCopiedDns(true);
                         setTimeout(() => setCopiedDns(false), 2000);
                       }}
@@ -360,8 +360,8 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                       <tbody className="text-slate-200 divide-y divide-slate-800 bg-slate-950/60">
                         <tr>
                           <td className="p-2 text-indigo-400 font-bold">TXT</td>
-                          <td className="p-2 text-amber-300">@ (or Sas-dijitalProducts.com)</td>
-                          <td className="p-2 text-emerald-400 break-all">google-site-verification=sas-dijitalproducts-domain-token-2026</td>
+                          <td className="p-2 text-amber-300">@ (or Shaduman-DijitalProducts.com)</td>
+                          <td className="p-2 text-emerald-400 break-all">google-site-verification=shaduman-dijitalproducts-domain-token-2026</td>
                           <td className="p-2 text-slate-400">3600 (Auto)</td>
                         </tr>
                       </tbody>
@@ -377,7 +377,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                     </span>
                     <button
                       onClick={() => {
-                        navigator.clipboard.writeText('<meta name="google-site-verification" content="sas-dijitalproducts-meta-token-2026" />');
+                        navigator.clipboard.writeText('<meta name="google-site-verification" content="shaduman-dijitalproducts-meta-token-2026" />');
                         setCopiedMeta(true);
                         setTimeout(() => setCopiedMeta(false), 2000);
                       }}
@@ -388,7 +388,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                     </button>
                   </div>
                   <pre className="p-2.5 rounded-lg bg-slate-950 border border-slate-800 text-[11px] font-mono text-cyan-300 overflow-x-auto">
-                    {'<meta name="google-site-verification" content="sas-dijitalproducts-meta-token-2026" />'}
+                    {'<meta name="google-site-verification" content="shaduman-dijitalproducts-meta-token-2026" />'}
                   </pre>
                   <p className="text-[11px] text-slate-400">
                     {isKu 
@@ -431,7 +431,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
 
                   <div className="flex items-center gap-2">
                     <div className="flex-1 flex items-center bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs">
-                      <span className="text-slate-500 font-mono">https://Sas-dijitalProducts.com/</span>
+                      <span className="text-slate-500 font-mono">https://Shaduman-DijitalProducts.com/</span>
                       <span className="text-emerald-400 font-mono font-bold">sitemap.xml</span>
                     </div>
 
@@ -464,7 +464,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                       rel="noopener noreferrer"
                       className="text-cyan-400 hover:underline flex items-center gap-1 font-mono"
                     >
-                      <span>https://Sas-dijitalProducts.com/sitemap.xml</span>
+                      <span>https://Shaduman-DijitalProducts.com/sitemap.xml</span>
                       <ExternalLink className="w-3 h-3" />
                     </a>
                   </div>
@@ -484,7 +484,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                   <p className="text-xs text-slate-400 leading-relaxed">
                     {isKu ? (
                       <>
-                        دوای ئەوەی هەر بەرهەمێکی نوێت زیاد کرد، دەتوانیت لە بەشی سەرەوەی Search Console لە بەشی <strong>Inspect any URL</strong> ناونیشانی بەرهەمەکە دابنێیت (وەک: <code>https://Sas-dijitalProducts.com/#product-prod-1</code>) و دوگمەی <strong>Request Indexing</strong> دابگریت تا لە ماوەی چەند کاژێرێکدا لە گووگڵ دەربکەوێت.
+                        دوای ئەوەی هەر بەرهەمێکی نوێت زیاد کرد، دەتوانیت لە بەشی سەرەوەی Search Console لە بەشی <strong>Inspect any URL</strong> ناونیشانی بەرهەمەکە دابنێیت (وەک: <code>https://Shaduman-DijitalProducts.com/#product-prod-1</code>) و دوگمەی <strong>Request Indexing</strong> دابگریت تا لە ماوەی چەند کاژێرێکدا لە گووگڵ دەربکەوێت.
                       </>
                     ) : (
                       <>
@@ -635,7 +635,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                 {/* Search query representation */}
                 <div className="flex items-center gap-2 pb-4 mb-4 border-b border-slate-800/80 text-xs text-slate-400">
                   <Search className="w-3.5 h-3.5 text-slate-500" />
-                  <span className="text-slate-200 font-medium">بەرهەمە دیجیتاڵییەکان Sas-dijitalProducts</span>
+                  <span className="text-slate-200 font-medium">بەرهەمە دیجیتاڵییەکان Shaduman-DijitalProducts</span>
                 </div>
 
                 {/* Simulated Result 1: Homepage */}
@@ -650,7 +650,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                       S
                     </div>
                     <div>
-                      <div className="text-slate-200 font-semibold leading-none">Sas-dijitalProducts</div>
+                      <div className="text-slate-200 font-semibold leading-none">Shaduman-DijitalProducts</div>
                       <div className="text-[11px] text-slate-500">{baseUrl}</div>
                     </div>
                   </a>
@@ -661,7 +661,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                       rel="noopener noreferrer"
                       className="text-blue-400 hover:text-blue-300 hover:underline"
                     >
-                      Sas-dijitalProducts – پلاتفۆرمی بەرهەمە دیجیتاڵییەکان لە گووگڵ
+                      Shaduman-DijitalProducts – پلاتفۆرمی بەرهەمە دیجیتاڵییەکان لە گووگڵ
                     </a>
                   </h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
@@ -681,7 +681,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                       S
                     </div>
                     <div className="text-[11px] text-slate-400">
-                      {typeof window !== 'undefined' ? window.location.host : 'Sas-dijitalProducts.com'} › products › {sampleProduct.id}
+                      {typeof window !== 'undefined' ? window.location.host : 'Shaduman-DijitalProducts.com'} › products › {sampleProduct.id}
                     </div>
                   </a>
                   <h4 className="text-base font-semibold leading-snug">
@@ -691,7 +691,7 @@ export const GoogleSeoHubModal: React.FC<GoogleSeoHubModalProps> = ({
                       rel="noopener noreferrer"
                       className="text-blue-400 hover:text-blue-300 hover:underline"
                     >
-                      {sampleProduct.titleKu || sampleProduct.titleEn} | Sas-dijitalProducts
+                      {sampleProduct.titleKu || sampleProduct.titleEn} | Shaduman-DijitalProducts
                     </a>
                   </h4>
                   <div className="flex items-center gap-2 text-xs text-amber-300 font-medium">
